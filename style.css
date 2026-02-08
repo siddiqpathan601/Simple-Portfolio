@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #F9F7F7;
+  color: #112D4E;
+}
+
+.header {
+  height: 70px;
+  background: #DBE2EF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  border-bottom: 2px solid #3F72AF;
+}
+
+.logo p {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #3F72AF;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #112D4E;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #3F72AF;
+}
+
+.banner {
+  height: 700px;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  background: linear-gradient(135deg, #DBE2EF, #F9F7F7);
+}
+
+.details {
+  max-width: 700px;
+}
+
+.t1 {
+  font-size: 50px;
+  font-weight: 300;
+}
+
+.t2 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #3F72AF;
+}
+
+.desc {
+  margin-top: 15px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.cta {
+  margin-top: 30px;
+  padding: 15px 40px;
+  font-size: 18px;
+  background: #3F72AF;
+  color: #fff;
+  border: 2px solid #3F72AF;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background: transparent;
+  color: #3F72AF;
+}
+
+.section {
+  padding: 70px 5%;
+  background: #DBE2EF;
+}
+
+.section.light {
+  background: #F9F7F7;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 45px;
+  font-weight: 300;
+}
+
+.section-child {
+  margin-top: 50px;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.section-child.center {
+  justify-content: center;
+  text-align: center;
+}
+
+.card {
+  flex: 1 1 250px;  
+  max-width: 280px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.08);
+}
+
+.card h2,
+.card h3 {
+  margin: 15px 0;
+}
+
+.icon {
+  font-size: 55px;
+  color: #3F72AF;
+}
+
+.about-box {
+  max-width: 800px;
+}
+
+.about-box p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.about-list {
+  list-style: none;
+  margin-top: 20px;
+  line-height: 2;
+}
+
+.about-list a {
+  color: #3F72AF;
+  text-decoration: none;
+}
+
+.contact-text {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.footer {
+  background: #112D4E;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+}
+
+.social a {
+  margin: 0 10px;
+  color: #DBE2EF;
+  font-size: 20px;
+} 
+.social a:hover {
+  color: #3F72AF;
+}
